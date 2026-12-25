@@ -1,0 +1,64 @@
+Feature,Importance
+numeric__submission_rate,0.12686583
+binary__average_score_missing,0.10116441
+categorical__code_module_CCC,0.03385911
+categorical__code_module_BBB,0.033776864
+categorical__code_module_GGG,0.028720928
+numeric__average_score,0.027672356
+numeric__assessments_due,0.02691761
+categorical__disability_N,0.022531081
+categorical__disability_Y,0.021018282
+categorical__code_module_EEE,0.020596143
+categorical__code_module_DDD,0.017684238
+categorical__code_module_AAA,0.01690109
+categorical__code_presentation_2013J,0.016040236
+categorical__highest_education_Lower Than A Level,0.015624025
+numeric__studied_credits,0.014875761
+categorical__code_module_FFF,0.013644952
+categorical__region_Wales,0.013545112
+numeric__active_days,0.012944236
+categorical__code_presentation_2014J,0.0126218675
+categorical__gender_F,0.011788268
+binary__submission_rate_missing,0.011573514
+numeric__early_activity,0.011551824
+numeric__recent_activity,0.011465469
+categorical__imd_band_70-80%,0.01135092
+categorical__gender_M,0.011308212
+numeric__assessments_submitted,0.011061045
+categorical__imd_band_20-30%,0.011052317
+categorical__age_band_35-55,0.010978591
+numeric__total_clicks,0.010947718
+binary__imd_band_missing,0.010946623
+categorical__code_presentation_2014B,0.01092436
+categorical__imd_band_90-100%,0.010848142
+categorical__code_presentation_2013B,0.010675199
+numeric__unique_sites,0.010546463
+categorical__imd_band_10-20,0.010456342
+categorical__imd_band_0-10%,0.010452535
+categorical__imd_band_50-60%,0.01036549
+categorical__region_London Region,0.010229901
+numeric__date_registration,0.010210557
+categorical__region_Scotland,0.01009476
+categorical__region_South West Region,0.010084501
+numeric__num_of_prev_attempts,0.010055436
+categorical__highest_education_A Level or Equivalent,0.010054894
+categorical__highest_education_HE Qualification,0.009879583
+categorical__imd_band_60-70%,0.009807027
+categorical__region_East Anglian Region,0.009748972
+categorical__region_South Region,0.009650729
+categorical__highest_education_Post Graduate Qualification,0.009476563
+categorical__region_Yorkshire Region,0.009476078
+categorical__region_Ireland,0.009465565
+categorical__age_band_0-35,0.009458884
+categorical__region_North Western Region,0.009453688
+categorical__region_West Midlands Region,0.009253704
+categorical__imd_band_30-40%,0.009086856
+categorical__imd_band_40-50%,0.008795935
+categorical__region_North Region,0.008738805
+categorical__highest_education_No Formal quals,0.00871327
+categorical__region_East Midlands Region,0.008635084
+categorical__region_South East Region,0.008593864
+categorical__imd_band_80-90%,0.008108871
+categorical__age_band_55<=,0.0076292534
+binary__registration_date_missing,0.0
+binary__date_registration_missing,0.0

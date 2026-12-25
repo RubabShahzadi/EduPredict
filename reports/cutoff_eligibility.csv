@@ -1,0 +1,4 @@
+cutoff_day,total_records,withdrawn_by_cutoff,unknown_withdrawal_timing,eligible_records,eligible_withdrawn,eligible_non_withdrawn,eligible_withdrawal_rate_pct
+14,32593,4466,93,28026,5597,22429,19.97
+30,32593,5119,93,27373,4944,22429,18.06
+45,32593,5664,93,26828,4399,22429,16.4

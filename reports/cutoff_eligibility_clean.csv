@@ -1,0 +1,4 @@
+cutoff_day,eligible_records,eligible_withdrawn,eligible_non_withdrawn,withdrawal_rate_pct,withdrawn_after_cutoff,withdrawn_on_or_before_cutoff,pre_course_withdrawals,unknown_timing_excluded,contradictory_records_excluded
+14,28025,5597,22428,19.97,5597,1790,2676,93,9
+30,27372,4944,22428,18.06,4944,2443,2676,93,9
+45,26827,4399,22428,16.4,4399,2988,2676,93,9

@@ -1,0 +1,20 @@
+feature,source_dataset,data_type,description,cutoff_day,leakage_rule
+gender,studentInfo,Categorical,Student gender,30,Use only information available on or before Day 30
+region,studentInfo,Categorical,Geographical region,30,Use only information available on or before Day 30
+highest_education,studentInfo,Categorical,Prior education,30,Use only information available on or before Day 30
+imd_band,studentInfo,Categorical,Socioeconomic indicator,30,Use only information available on or before Day 30
+age_band,studentInfo,Categorical,Age category,30,Use only information available on or before Day 30
+num_of_prev_attempts,studentInfo,Numeric,Previous attempts,30,Use only information available on or before Day 30
+studied_credits,studentInfo,Numeric,Registered study credits,30,Use only information available on or before Day 30
+disability,studentInfo,Categorical,Disability indicator,30,Use only information available on or before Day 30
+registration_timing,studentRegistration,Numeric,Days relative to course start,30,Use only information available on or before Day 30
+total_clicks,studentVle,Numeric,Total VLE clicks,30,Use only information available on or before Day 30
+active_days,studentVle,Numeric,Distinct days with activity,30,Use only information available on or before Day 30
+unique_sites,studentVle,Numeric,Distinct learning sites,30,Use only information available on or before Day 30
+average_daily_clicks,studentVle,Numeric,Average clicks per active day,30,Use only information available on or before Day 30
+early_activity,studentVle,Numeric,Clicks during Days 0-14,30,Use only information available on or before Day 30
+recent_activity,studentVle,Numeric,Clicks during Days 15-30,30,Use only information available on or before Day 30
+assessments_available,assessments,Numeric,Assessments due by Day 30,30,Use only information available on or before Day 30
+assessments_submitted,studentAssessment,Numeric,Assessments submitted by Day 30,30,Use only information available on or before Day 30
+average_score,studentAssessment,Numeric,Mean observed assessment score by Day 30,30,Use only information available on or before Day 30
+submission_rate,studentAssessment,Numeric,Submitted assessments / assessments due by Day 30,30,Use only information available on or before Day 30

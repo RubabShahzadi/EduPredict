@@ -1,0 +1,103 @@
+code_module,code_presentation,id_student,gender,region,highest_education,imd_band,age_band,num_of_prev_attempts,studied_credits,disability,final_result,date_unregistration,has_unregistration_date,is_withdrawn
+BBB,2013J,362907,F,South West Region,Lower Than A Level,20-30%,35-55,2,60,N,Fail,0.0,True,False
+BBB,2013J,365288,F,South Region,A Level or Equivalent,70-80%,0-35,0,60,N,Fail,0.0,True,False
+BBB,2013J,554243,F,South West Region,Lower Than A Level,60-70%,0-35,0,60,N,Fail,166.0,True,False
+BBB,2014B,2512349,F,Yorkshire Region,Lower Than A Level,40-50%,35-55,0,60,N,Withdrawn,,False,True
+BBB,2014J,271047,F,South West Region,Lower Than A Level,90-100%,0-35,0,60,N,Withdrawn,,False,True
+BBB,2014J,417978,F,Wales,HE Qualification,80-90%,35-55,0,60,N,Withdrawn,,False,True
+BBB,2014J,636660,F,North Western Region,Lower Than A Level,0-10%,0-35,0,60,N,Withdrawn,,False,True
+BBB,2014J,647876,F,East Anglian Region,Lower Than A Level,80-90%,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,652754,F,South Region,Lower Than A Level,70-80%,0-35,0,60,N,Withdrawn,,False,True
+BBB,2014J,675671,F,West Midlands Region,A Level or Equivalent,0-10%,35-55,0,60,N,Withdrawn,,False,True
+BBB,2014J,682375,F,South Region,Lower Than A Level,90-100%,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,682538,M,West Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,683536,F,North Western Region,Lower Than A Level,0-10%,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,688600,F,London Region,Lower Than A Level,50-60%,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,690102,M,Ireland,Lower Than A Level,10-20,35-55,0,60,N,Withdrawn,,False,True
+BBB,2014J,693934,F,Scotland,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn,,False,True
+BBB,2014J,698352,F,Yorkshire Region,A Level or Equivalent,0-10%,0-35,0,60,N,Withdrawn,,False,True
+CCC,2014J,393094,M,West Midlands Region,Lower Than A Level,20-30%,0-35,0,150,N,Withdrawn,,False,True
+CCC,2014J,482938,M,South East Region,Lower Than A Level,30-40%,35-55,0,180,N,Withdrawn,,False,True
+CCC,2014J,498225,M,South Region,HE Qualification,70-80%,35-55,1,30,N,Withdrawn,,False,True
+CCC,2014J,500031,F,South West Region,Lower Than A Level,80-90%,35-55,0,60,N,Withdrawn,,False,True
+CCC,2014J,510846,M,South West Region,Lower Than A Level,10-20,35-55,0,60,N,Withdrawn,,False,True
+CCC,2014J,512546,M,Scotland,A Level or Equivalent,30-40%,0-35,0,30,N,Withdrawn,,False,True
+CCC,2014J,529309,M,East Midlands Region,A Level or Equivalent,40-50%,0-35,0,90,N,Withdrawn,,False,True
+CCC,2014J,542180,F,South West Region,Lower Than A Level,40-50%,0-35,0,300,Y,Withdrawn,,False,True
+CCC,2014J,560399,M,South Region,HE Qualification,70-80%,35-55,0,90,N,Withdrawn,,False,True
+CCC,2014J,575265,M,Yorkshire Region,Lower Than A Level,0-10%,0-35,0,90,N,Withdrawn,,False,True
+CCC,2014J,587547,M,Yorkshire Region,A Level or Equivalent,0-10%,35-55,0,90,N,Withdrawn,,False,True
+CCC,2014J,594319,M,Scotland,HE Qualification,30-40%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,594627,M,North Western Region,A Level or Equivalent,30-40%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,601857,F,South Region,Lower Than A Level,60-70%,0-35,0,120,Y,Withdrawn,,False,True
+CCC,2014J,604379,M,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,90,N,Withdrawn,,False,True
+CCC,2014J,606182,M,Scotland,A Level or Equivalent,70-80%,35-55,0,60,N,Withdrawn,,False,True
+CCC,2014J,609044,M,London Region,A Level or Equivalent,20-30%,0-35,1,60,N,Withdrawn,,False,True
+CCC,2014J,632904,M,Scotland,HE Qualification,40-50%,0-35,1,60,N,Withdrawn,,False,True
+CCC,2014J,638040,M,Scotland,Post Graduate Qualification,50-60%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,642627,M,London Region,A Level or Equivalent,60-70%,0-35,0,90,N,Withdrawn,,False,True
+CCC,2014J,645867,M,Scotland,HE Qualification,70-80%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,648654,M,West Midlands Region,Lower Than A Level,50-60%,0-35,0,60,N,Withdrawn,,False,True
+CCC,2014J,678382,M,South West Region,Lower Than A Level,30-40%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,685289,F,London Region,A Level or Equivalent,70-80%,0-35,0,90,N,Withdrawn,,False,True
+CCC,2014J,687348,F,London Region,Lower Than A Level,10-20,35-55,0,120,Y,Withdrawn,,False,True
+CCC,2014J,688028,F,South Region,A Level or Equivalent,20-30%,0-35,0,120,N,Withdrawn,,False,True
+CCC,2014J,1307784,F,London Region,HE Qualification,30-40%,35-55,1,60,N,Withdrawn,,False,True
+CCC,2014J,2504694,F,North Western Region,Lower Than A Level,10-20,0-35,0,90,Y,Withdrawn,,False,True
+DDD,2013B,2155857,M,North Region,A Level or Equivalent,10-20,0-35,0,180,N,Withdrawn,,False,True
+DDD,2013J,315082,M,West Midlands Region,A Level or Equivalent,50-60%,0-35,0,60,N,Fail,0.0,True,False
+DDD,2013J,403052,F,Yorkshire Region,HE Qualification,20-30%,0-35,0,150,N,Fail,0.0,True,False
+DDD,2013J,582954,M,London Region,Lower Than A Level,10-20,0-35,0,120,N,Fail,-7.0,True,False
+DDD,2014B,227826,M,East Midlands Region,A Level or Equivalent,80-90%,0-35,1,60,N,Withdrawn,,False,True
+DDD,2014J,364307,F,London Region,A Level or Equivalent,30-40%,0-35,1,150,N,Withdrawn,,False,True
+DDD,2014J,509998,F,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,120,N,Withdrawn,,False,True
+DDD,2014J,557083,F,North Western Region,Lower Than A Level,10-20,0-35,1,120,Y,Withdrawn,,False,True
+DDD,2014J,580838,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,Withdrawn,,False,True
+DDD,2014J,610609,F,South Region,Lower Than A Level,60-70%,0-35,1,60,N,Withdrawn,,False,True
+DDD,2014J,656009,F,West Midlands Region,Lower Than A Level,40-50%,0-35,0,120,N,Withdrawn,,False,True
+DDD,2014J,676010,M,South Region,A Level or Equivalent,90-100%,0-35,0,120,Y,Withdrawn,,False,True
+DDD,2014J,680293,F,North Region,A Level or Equivalent,?,0-35,0,60,N,Withdrawn,,False,True
+DDD,2014J,681960,M,Yorkshire Region,Lower Than A Level,10-20,0-35,0,210,N,Withdrawn,,False,True
+DDD,2014J,685069,F,South East Region,A Level or Equivalent,20-30%,0-35,0,120,Y,Withdrawn,,False,True
+DDD,2014J,687777,F,Scotland,Lower Than A Level,80-90%,0-35,0,120,N,Withdrawn,,False,True
+DDD,2014J,693161,M,East Midlands Region,Lower Than A Level,10-20,0-35,0,120,N,Withdrawn,,False,True
+DDD,2014J,694019,M,Wales,A Level or Equivalent,60-70%,0-35,0,60,N,Withdrawn,,False,True
+DDD,2014J,695799,F,South Region,HE Qualification,60-70%,0-35,0,60,N,Withdrawn,,False,True
+DDD,2014J,1197062,F,East Midlands Region,Lower Than A Level,90-100%,35-55,0,60,N,Withdrawn,,False,True
+DDD,2014J,1733160,M,Scotland,HE Qualification,20-30%,35-55,0,60,Y,Withdrawn,,False,True
+EEE,2014J,649248,F,Yorkshire Region,Lower Than A Level,50-60%,0-35,0,90,N,Withdrawn,,False,True
+EEE,2014J,676025,M,South Region,Lower Than A Level,10-20,0-35,0,60,N,Withdrawn,,False,True
+EEE,2014J,677250,F,South East Region,Lower Than A Level,70-80%,35-55,0,60,N,Withdrawn,,False,True
+EEE,2014J,682673,F,South East Region,HE Qualification,30-40%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2013J,234004,M,Yorkshire Region,A Level or Equivalent,50-60%,0-35,0,60,N,Fail,0.0,True,False
+FFF,2013J,523777,M,North Region,A Level or Equivalent,0-10%,35-55,1,60,N,Fail,0.0,True,False
+FFF,2013J,601640,M,London Region,HE Qualification,20-30%,0-35,0,90,N,Fail,-4.0,True,False
+FFF,2013J,607407,F,North Western Region,A Level or Equivalent,0-10%,0-35,0,120,N,Withdrawn,,False,True
+FFF,2014B,437529,M,South Region,A Level or Equivalent,80-90%,35-55,0,60,N,Withdrawn,,False,True
+FFF,2014J,64777,M,North Western Region,Lower Than A Level,30-40%,0-35,1,90,Y,Withdrawn,,False,True
+FFF,2014J,149964,M,East Anglian Region,Lower Than A Level,70-80%,0-35,0,240,N,Withdrawn,,False,True
+FFF,2014J,197188,M,North Western Region,Lower Than A Level,0-10%,0-35,0,120,Y,Withdrawn,,False,True
+FFF,2014J,275127,M,Wales,A Level or Equivalent,80-90%,0-35,0,120,N,Withdrawn,,False,True
+FFF,2014J,561311,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,120,Y,Withdrawn,,False,True
+FFF,2014J,595262,M,West Midlands Region,Lower Than A Level,0-10%,0-35,0,90,N,Withdrawn,,False,True
+FFF,2014J,627379,M,London Region,Lower Than A Level,30-40%,0-35,1,90,N,Withdrawn,,False,True
+FFF,2014J,629394,M,Scotland,A Level or Equivalent,20-30%,0-35,1,60,N,Withdrawn,,False,True
+FFF,2014J,629907,F,North Western Region,Lower Than A Level,10-20,35-55,0,120,N,Withdrawn,,False,True
+FFF,2014J,631772,M,Scotland,Lower Than A Level,90-100%,35-55,0,120,N,Withdrawn,,False,True
+FFF,2014J,632634,M,East Midlands Region,A Level or Equivalent,40-50%,0-35,1,60,Y,Withdrawn,,False,True
+FFF,2014J,639993,M,East Anglian Region,A Level or Equivalent,60-70%,0-35,0,60,Y,Withdrawn,,False,True
+FFF,2014J,646498,M,South West Region,A Level or Equivalent,20-30%,0-35,0,120,Y,Withdrawn,,False,True
+FFF,2014J,648576,M,East Midlands Region,Lower Than A Level,30-40%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2014J,648611,M,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2014J,656622,M,West Midlands Region,Lower Than A Level,60-70%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2014J,674935,M,Wales,A Level or Equivalent,90-100%,0-35,0,90,N,Withdrawn,,False,True
+FFF,2014J,675613,M,North Western Region,A Level or Equivalent,20-30%,0-35,0,90,N,Withdrawn,,False,True
+FFF,2014J,680349,M,Yorkshire Region,A Level or Equivalent,70-80%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2014J,690137,M,East Anglian Region,Lower Than A Level,40-50%,0-35,0,60,N,Withdrawn,,False,True
+FFF,2014J,694059,F,Scotland,HE Qualification,40-50%,35-55,0,60,N,Withdrawn,,False,True
+FFF,2014J,694715,M,East Midlands Region,A Level or Equivalent,20-30%,0-35,0,180,N,Withdrawn,,False,True
+FFF,2014J,2398260,M,London Region,Lower Than A Level,10-20,35-55,0,180,N,Withdrawn,,False,True
+FFF,2014J,2622634,M,Ireland,A Level or Equivalent,10-20,35-55,1,60,N,Withdrawn,,False,True
+GGG,2013J,590248,F,Yorkshire Region,Lower Than A Level,30-40%,0-35,0,30,N,Withdrawn,,False,True
+GGG,2014J,646891,F,South Region,Lower Than A Level,10-20,35-55,0,60,N,Withdrawn,,False,True
+GGG,2014J,685028,F,Ireland,Lower Than A Level,60-70%,35-55,0,30,N,Withdrawn,,False,True
